@@ -6,11 +6,11 @@ Nur-Mehdea Atega
 
 ## Repository
 
-https://github.com/begging4clients/Atega_NurMehdea_CSFV1
+[https://github.com/begging4clients/Atega_NurMehdea_CSFV1](https://github.com/begging4clients/personalportfolioproject)
 
 ## Live Site
 
-https://begging4clients.github.io/Atega_NurMehdea_CSFV1/
+[https://begging4clients.github.io/Atega_NurMehdea_CSFV1/](https://begging4clients.github.io/personalportfolioproject/)
 
 ## Description
 
@@ -40,12 +40,10 @@ A personal portfolio designed like an editorial profile sheet or case file: off-
 
 **Desktop**
 
-![Full Desktop Light mode view](images/fullsize-screenshot-desktop-light.png)
+![Desktop Light mode view](images/desktop-light.png)
 
-![Full Desktop Dark mode view](images/fullsize-screenshot-desktop-dark.png)
+![Desktop Dark mode view](images/desktop-dark.png)
 
 **Mobile**
 
-![Full Mobile Light mode view](images/fullsize-screenshot-mobile-light.png)
-
-![Full Mobile Dark mode view](images/fullsize-screenshot-mobile-dark.png)
+![Mobile view](images/mobile.png)
