@@ -46,4 +46,4 @@ A personal portfolio designed like an editorial profile sheet or case file: off-
 
 **Mobile**
 
-![Mobile view](images/mobile.png)
+![Mobile view](images/mobile.jpg)
