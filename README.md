@@ -6,11 +6,11 @@ Nur-Mehdea Atega
 
 ## Repository
 
-[https://github.com/begging4clients/Atega_NurMehdea_CSFV1](https://github.com/begging4clients/personalportfolioproject)
+[https://github.com/begging4clients/personalportfolioproject](https://github.com/begging4clients/personalportfolioproject)
 
 ## Live Site
 
-[https://begging4clients.github.io/Atega_NurMehdea_CSFV1/](https://begging4clients.github.io/personalportfolioproject/)
+[https://begging4clients.github.io/personalportfolioproject/](https://begging4clients.github.io/personalportfolioproject/)
 
 ## Description
 
